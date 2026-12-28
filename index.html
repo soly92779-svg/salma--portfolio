@@ -55,6 +55,16 @@ header{height:78px;display:flex;align-items:center;background:var(--cream);posit
 @media(max-width:820px){.hero{grid-template-columns:1fr}.contact-inner{gap:12px;flex-wrap:wrap}.contact .rule{width:44px}}
 @media(max-width:520px){.contact{padding:26px 0 52px}.contact-inner{flex-direction:column;gap:12px}.contact .rule,.contact .vdiv{display:none}.strip-deco{width:130px;height:100px;left:-52px;bottom:-40px;opacity:.9}.dots-deco{right:10px;bottom:14px;width:58px;height:38px;background-size:9px 9px;opacity:.75}.social{gap:16px}.social svg{width:21px;height:21px}.project-info h3 .ar{font-size:22px}}
 
+
+/* --- hero artwork taken from the mockup: right edge bleeds to the page edge, bottom sits on the section seam --- */
+.hero{width:100%;max-width:none;margin:0;padding-left:max(4%,calc((100% - 1120px)/2));padding-right:0}
+.portrait-wrap{max-width:none;aspect-ratio:871/551;margin:0}
+@media(min-width:821px){
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:stretch;padding-bottom:0}
+.hero-copy{align-self:center}
+.portrait-wrap{height:100%;display:flex;align-items:flex-end;justify-content:flex-end}
+.portrait{width:100%;height:100%;object-fit:contain;object-position:bottom right}
+}
 </style>
 </head>
 <body>
